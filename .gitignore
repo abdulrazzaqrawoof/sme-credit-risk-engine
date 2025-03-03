@@ -1,0 +1,16 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*.csv
+data/processed/*.csv
+data/external/world_bank_macro.csv
+data/external/faiss_index/
+models/*.pkl
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
+*.pdf
+.ipynb_checkpoints/
