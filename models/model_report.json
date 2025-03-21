@@ -1,0 +1,31 @@
+{
+  "best_model": "xgboost",
+  "smote_applied": true,
+  "cv_folds": 5,
+  "random_seed": 42,
+  "feature_count": 33,
+  "models": {
+    "xgboost": {
+      "cv_roc_auc_mean": 0.9611,
+      "cv_roc_auc_std": 0.0062,
+      "cv_pr_auc_mean": 0.9699,
+      "roc_auc": 0.7732,
+      "pr_auc": 0.4799,
+      "ks_statistic": 0.4162,
+      "gini": 0.5464,
+      "brier_score": 0.1218,
+      "f1_score": 0.4088
+    },
+    "lightgbm": {
+      "cv_roc_auc_mean": 0.9604,
+      "cv_roc_auc_std": 0.0051,
+      "cv_pr_auc_mean": 0.9693,
+      "roc_auc": 0.7691,
+      "pr_auc": 0.49,
+      "ks_statistic": 0.3899,
+      "gini": 0.5381,
+      "brier_score": 0.12,
+      "f1_score": 0.4226
+    }
+  }
+}
