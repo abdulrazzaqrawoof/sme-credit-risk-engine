@@ -1,0 +1,35 @@
+# Sector Risk Profiles
+
+## Agriculture (risk score: 0.70 — HIGH)
+- Highly exposed to weather events, crop failures, commodity price swings
+- Seasonal revenue patterns create cash flow gaps
+- Mitigation: crop insurance, diversified income sources, irrigation
+
+## Construction (risk score: 0.60 — HIGH)
+- Project-based revenue with long payment cycles
+- Exposed to material cost inflation and project delays
+- Mitigation: milestone-based disbursement, performance bonds
+
+## Transport (risk score: 0.55 — MEDIUM-HIGH)
+- Fuel cost volatility, vehicle maintenance, regulatory compliance
+- Mitigation: fuel hedging, fleet insurance, route diversification
+
+## Manufacturing (risk score: 0.50 — MEDIUM)
+- Supply chain disruptions, input cost inflation
+- Mitigation: inventory management, supplier diversification
+
+## Food & Beverage (risk score: 0.45 — MEDIUM)
+- Perishable inventory, health regulation compliance
+- Mitigation: HACCP certification, cold chain management
+
+## Retail (risk score: 0.40 — MEDIUM-LOW)
+- Consumer spending sensitivity, inventory management
+- Mitigation: diversified product mix, e-commerce presence
+
+## Services (risk score: 0.35 — LOW-MEDIUM)
+- Lower capital requirements, more flexible cost structure
+- Mitigation: client diversification, recurring revenue contracts
+
+## Healthcare (risk score: 0.30 — LOW)
+- Inelastic demand, government reimbursement programs
+- Mitigation: licensing compliance, malpractice insurance

@@ -1,0 +1,21 @@
+# SME Credit Risk Policy — Decision Framework
+
+## 1. Overview
+The SME Credit Risk Engine scores loan applications from small and medium
+enterprises (SMEs) in emerging markets using alternative data signals.
+The model outputs a 12-month probability of default (PD_12m).
+
+## 2. Risk Tiers and Decisions
+- PD < 10%  → very_low risk  → APPROVE
+- PD 10-20% → low risk       → APPROVE
+- PD 20-35% → medium risk    → REVIEW (request additional documentation)
+- PD 35-50% → high risk      → DECLINE
+- PD > 50%  → very_high risk → DECLINE
+
+## 3. Recommended Maximum Loan
+For approved applications: max_loan = (1 - PD) × monthly_revenue × term_months × 0.5
+This ensures the debt-service coverage ratio remains above 2x.
+
+## 4. Adverse Action Notices
+When declining, the top 3 SHAP features with positive values (increases_risk)
+must be cited in the adverse action notice per regulatory requirements.

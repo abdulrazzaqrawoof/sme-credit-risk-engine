@@ -1,0 +1,32 @@
+# Macroeconomic Risk Overlays
+
+## Country-Level Indicators (World Bank)
+The model incorporates six macroeconomic indicators per country per year:
+
+1. GDP Growth (NY.GDP.MKTP.KD.ZG)
+   - Positive growth reduces systemic default risk
+   - Recession (negative growth) increases portfolio-level PD by ~15-25%
+
+2. Inflation (FP.CPI.TOTL.ZG)
+   - High inflation (>10%) erodes real income and increases default risk
+   - Hyperinflation (>50%) makes fixed-rate loans extremely risky
+
+3. Unemployment (SL.UEM.TOTL.ZS)
+   - High unemployment reduces consumer spending, hurting SME revenues
+   - Unemployment above 15% is a significant risk multiplier
+
+4. Ease of Doing Business (IC.BUS.EASE.XQ)
+   - Higher scores indicate better regulatory environment
+   - Correlates with lower default rates for registered businesses
+
+5. Domestic Credit to Private Sector (FS.AST.DOMS.GD.ZS)
+   - Higher credit penetration indicates more mature financial system
+   - Correlates with better credit culture and lower default rates
+
+6. GDP per Capita (NY.GDP.PCAP.KD)
+   - Higher income per capita reduces systemic risk
+   - Strong predictor of portfolio-level default rates
+
+## Target Countries
+Philippines (PH), Indonesia (ID), Vietnam (VN), Thailand (TH),
+Kenya (KE), Nigeria (NG)

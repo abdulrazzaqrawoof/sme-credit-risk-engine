@@ -1,0 +1,33 @@
+# Model Explainability — SHAP Values
+
+## What are SHAP Values?
+SHAP (SHapley Additive exPlanations) values measure the contribution of
+each feature to a specific prediction. They are derived from game theory
+and satisfy desirable properties: local accuracy, missingness, consistency.
+
+## Interpreting SHAP Values
+- Positive SHAP value: This feature INCREASES the predicted default probability
+- Negative SHAP value: This feature DECREASES the predicted default probability
+- Magnitude: Larger absolute value = stronger influence on this prediction
+- Base value: The average model output across all training samples (~0.176)
+
+## Example Interpretation
+For a declined application with PD = 0.62:
+  - credit_history_score: +0.42 (prior default strongly increases risk)
+  - debt_to_income_ratio: +0.18 (loan is large relative to income)
+  - business_maturity: +0.09 (business is less than 1 year old)
+  - has_bank_account: -0.05 (has a bank account, slightly reduces risk)
+  - education_score: -0.03 (bachelor degree, slightly reduces risk)
+
+Adverse action notice should cite: credit history, debt burden, business age.
+
+## Model Performance Benchmarks
+- ROC-AUC: 0.75 (good discrimination between defaulters and non-defaulters)
+- KS Statistic: 0.38 (strong separation of score distributions)
+- Gini Coefficient: 0.49 (equivalent to 2×AUC - 1)
+- Brier Score: 0.13 (well-calibrated probability estimates)
+
+## Limitations
+- Model trained on synthetic data; real-world performance will differ
+- Macro features are set to 0 at inference when live data is unavailable
+- Model should be retrained quarterly with fresh application data

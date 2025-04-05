@@ -1,0 +1,42 @@
+# Key Risk Factors — SME Credit Scoring
+
+## Financial Ratios
+- debt_to_income_ratio: Loan amount / (monthly_revenue × loan_term).
+  Values above 0.5 indicate high repayment stress. Above 1.0 is critical.
+- expense_ratio: Monthly expenses / monthly revenue.
+  Values above 0.85 leave insufficient margin for debt service.
+- loan_to_monthly_revenue: Loan / monthly revenue.
+  Values above 10x indicate the loan is disproportionate to business size.
+- monthly_net_income: Revenue minus expenses. Negative net income is a
+  strong default predictor.
+
+## Credit History
+- credit_history_score: Composite score (0-1) combining prior loan count
+  and default history. Any prior default adds 0.6 to this score.
+- previous_loan_default: Binary flag. The single strongest predictor of
+  future default. SHAP value typically +0.3 to +0.8.
+- num_previous_loans: More loans without defaults is positive; more loans
+  with defaults is strongly negative.
+
+## Business Profile
+- business_maturity: log(1 + years_in_operation). Businesses under 2 years
+  old (maturity < 1.1) carry significantly higher risk.
+- sector_risk_score: Agriculture (0.70) and construction (0.60) are highest
+  risk due to weather and project-cycle volatility. Healthcare (0.30) is
+  lowest risk.
+- num_employees: Proxy for business scale. More employees generally
+  indicates lower risk.
+- revenue_per_employee: Efficiency metric. Low values may indicate
+  overstaffing or low productivity.
+
+## Formal Indicators
+- has_bank_account: Formal banking relationship reduces risk by enabling
+  transaction monitoring and direct debit repayment.
+- has_business_registration: Registered businesses have legal accountability
+  and are less likely to default strategically.
+
+## Digital Footprint
+- has_online_presence: Google reviews or social media presence indicates
+  an established customer base and reputational stake.
+- google_review_score: Higher scores (4.0+) correlate with stable revenue
+  and customer satisfaction.
