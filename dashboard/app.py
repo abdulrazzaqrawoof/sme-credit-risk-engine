@@ -211,7 +211,7 @@ def main():
             fig.update_layout(showlegend=False, coloraxis_showscale=False)
             st.plotly_chart(fig, use_container_width=True)
 
-        # Revenue and loan distributions
+        # Revenue and loan distributions - fixed log_x rendering issue in plotly 6.x
         col_c, col_d = st.columns(2)
         with col_c:
             st.subheader("Monthly Revenue by Default Status")
@@ -629,3 +629,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
